@@ -1,0 +1,5 @@
+The game requires two and only two player to be played. Each player will have a fixed number of battleships, each battleship is varied in size. The game is played on a square map with fixed number of segment/tile for each player, eg. (5x5, 8x8). The size of the ship may varied from "1x2" up to "1x5" segment.
+
+The objective of the game is to destroy all opponent's battleships. This is a turn-based game, thus each player will take turn to make a move. On each player's interface, there will be 2 maps, being the player's map and the opponent's map. On the player's map, it shows the player's configuration (placement) of the battleships, as well as the segment/tile bombarded by opponent. On the opponent's map, it shows the segment/tile that player has chose to bombard, if the battleship is targeted on the segment/tile, it will be showed as well. Player may gain another move if a target is hit, or else it would be the opponent's turn.
+
+Players could only target segment/tile that has not been targeted previously. When the battleship is hit, both player would know as it would appear on both player's interface.
