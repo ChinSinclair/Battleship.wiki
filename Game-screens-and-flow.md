@@ -1,4 +1,4 @@
-!(https://drive.google.com/open?id=1TCaYCFW0wi5_z2gQ2EI9TeX42d24VtCD)>
+https://drive.google.com/open?id=1TCaYCFW0wi5_z2gQ2EI9TeX42d24VtCD
 
 ## Main Menu
 Main menu will be the first screen which will be displayed when player starts the game. From main menu player can choose if they wants to start a new game or they want to view high score.
