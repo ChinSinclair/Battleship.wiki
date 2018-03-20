@@ -1,4 +1,3 @@
-> For any of the screens you have noted, describe the details. Be particular for the in-game interaction the player does. 
 
 ## Custom Layout Screen
 It will a screen having the grid of the battle area. here player can arrange their ships. To arrange the ship player will drag and drop the ships from the panel into the grid.
