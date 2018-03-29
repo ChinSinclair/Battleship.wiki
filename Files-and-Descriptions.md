@@ -20,4 +20,16 @@
 |AIHardPlayer.vb|battleship/src/Model/AIHardPlayer.vb|Hard level AI players.|
 |AIMediumPlayer.vb|battleship/src/Model/AIMediumPlayer.vb|Medium level AI players.|
 |AIOption.vb|battleship/src/Model/AiOption.vb|Levels of AI players.|
-|AIPlayer.vb|battleship/src/Model/AIPlayer.vb|
+|AIPlayer.vb|battleship/src/Model/AIPlayer.vb|AI Players' functionality.|
+|AttackResult.vb|battleship/src/Model/AttackResult.vb|Gives the result after a shot has been made.|
+|BattleShipsGame.vb|battleship/src/Model/BattleShipsGame.vb|It will ensure the game at least have 2 players. Also, it allows players to swap turn and check if players are destoryed.|
+|Direction.vb|battleship/src/Model/Direction.vb|The direction that the ship can be oriented.|
+|ISeaGrid.vb|battleship/src/Model/ISeaGrid.vb|Defines the read only interface of a Grid. This allows each player to see and attack their opponents grid.|
+|Player.vb|battleship/src/Model/Player.vb|Player has its own _PlayerGrid, and can see an _EnemyGrid, it can also check if all ships are deployed and if all ships are detroyed. A Player can also attach.|
+|ResultOfAttack.vb|battleship/src/Model/ResultOfAttack.vb|The result of an attack.|
+|SeaGrid.vb|battleship/src/Model/SeaGrid.vb|The grid upon which the ships are deployed.|
+|SeaGridAdapter.vb|battleship/src/Model/SeaGridAdapter.vb|Allows for the change in a sea grid view.|
+|Ship.vb|battleship/src/Model/Ship.vb|All details about the ship.|
+|ShipName.vb|battleship/src/Model/ShipName.vb|The names of all of the ships in the game.|
+|Tile.vb|battleship/src/Model/Tile.vb|Tile knows its location on the grid, if it is a ship and if it has been shot before.|
+|TileView.vb|battleship/src/Model/TileView.vb|The values that are visable for a given tile.|
