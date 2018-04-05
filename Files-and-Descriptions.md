@@ -33,4 +33,5 @@
 |ShipName.vb|battleship/src/Model/ShipName.vb|The names of all of the ships in the game.|
 |Tile.vb|battleship/src/Model/Tile.vb|Tile knows its location on the grid, if it is a ship and if it has been shot before.|
 |TileView.vb|battleship/src/Model/TileView.vb|The values that are visable for a given tile.|
-|resources|asd|asd|
+|deploy_button_hl.png|battleship/Resources/images|Image that is used to indicate the chosen ship|
+|deploy_dir_button_horiz.png, deploy_dir_button_vert.png, diploy_play-button.png, deploy_randomize_button.png|battleship/Resources/images|Button images that are used during the deployment stage of the game|
