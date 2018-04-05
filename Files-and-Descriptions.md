@@ -35,3 +35,8 @@
 |TileView.vb|battleship/src/Model/TileView.vb|The values that are visable for a given tile.|
 |deploy_button_hl.png|battleship/Resources/images|Image that is used to indicate the chosen ship|
 |deploy_dir_button_horiz.png, deploy_dir_button_vert.png, diploy_play-button.png, deploy_randomize_button.png|battleship/Resources/images|Button images that are used during the deployment stage of the game|
+|deploy_jpg|battleship/Resources/images|The background image for deployment stage of the game|
+|discover.jpg|battleship/Resources/images|The background image for gameplay stage of the game|
+|explosion.png|battleship/Resources/images|Sprite icons indicating explosion when ship is hit during the game|
+|loader_empty.png, loader_full.png|battleship/Resources/images|The loading bar that indicates how much of the game is being loaded|
+|main_page.jpg|battleship/Resources/images|The main page of the game|
