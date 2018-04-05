@@ -5,7 +5,7 @@
 | clean.sh      | battleship/clean.sh| Clean the execution|
 | contributors.txt | battleship/contributors.txt      |  People who contribute to the game  |
 |readme.txt     | battleship/read.txt| Sample guide to run the program|
-| resources     | battleship/resource| Resources that applied to the game such as animation, sounds, images etc.|
+| resources     | battleship/resource| Resources that applied to the game such as animation, sounds, images and fonts etc.|
 |UtilityFunctions.vb| battleship/src/UtilityFunctions.vb|This includes a number of utility methods for drawing and interacting with the Mouse.|
 |DeploymentController.vb| battleship/src/DeploymentController.vb|Controls the players' actions during the deployment phase.|
 |DiscoveryController.vb| battleship/src/DiscoveryController.vb| Handled the battle phase.|
