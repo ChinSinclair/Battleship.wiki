@@ -7,7 +7,7 @@
 |readme.txt     | battleship/read.txt| Sample guide to run the program|
 | resources     | battleship/Resources| Resources that applied to the game such as animation, sounds, images and fonts etc.|
 |highscores.txt| battle/Resources/highscores.txt|Save the high scores.|
-|hit.wav, lose.wav, winner.wav, watershot.wav, sink.wav, error.wav, SwinGameStart.wav, horrordrone.mp3| battle/Resources/sounds/lose.wav| Sounds that will be played in different situation in the game, such lose, win and hit something etc.|
+|hit.wav, lose.wav, winner.wav, watershot.wav, sink.wav, error.wav, SwinGameStart.wav, horrordrone.mp3| battle/Resources/sounds| Sounds that will be played in different situation in the game, such lose, win and hit something etc.|
 |deploy_button_hl.png|battleship/Resources/images|Image that is used to indicate the chosen ship|
 |deploy_dir_button_horiz.png, deploy_dir_button_vert.png, diploy_play-button.png, deploy_randomize_button.png|battleship/Resources/images|Button images that are used during the deployment stage of the game|
 |deploy_jpg|battleship/Resources/images|The background image for deployment stage of the game|
