@@ -40,3 +40,8 @@
 |explosion.png|battleship/Resources/images|Sprite icons indicating explosion when ship is hit during the game|
 |loader_empty.png, loader_full.png|battleship/Resources/images|The loading bar that indicates how much of the game is being loaded|
 |main_page.jpg|battleship/Resources/images|The main page of the game|
+|ship_deploy_horiz_1.png, ship_deploy_horiz_2.png, ship_deploy_horiz_3.png, ship_deploy_horiz_4.png, ship_deploy_horiz_5.png|battleship/Resources/images|The horizontal ship icon in the deployment stage of the game|
+|ship_deploy_vert_1.png, ship_deploy_vert_2.png, ship_deploy_vert_3.png, ship_deploy_vert_4.png, ship_deploy_vert_5.png|battleship/Resources/images|The vertical ship icon in the deployment stage of the game|
+|splash.png|battleship/Resources/images|Sprite icons indicating splash when nothing is hit when targeted during the game|
+|SplashBack.png|battleship/Resources/images|Buffer image background|
+|SwinGameAni.jpg, SwinGameAni.png|battleship/Resources/images|SwinGame framework startup animation|
