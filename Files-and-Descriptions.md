@@ -5,10 +5,10 @@
 | clean.sh      | battleship/clean.sh| Clean the execution|
 | contributors.txt | battleship/contributors.txt      |  People who contribute to the game  |
 |readme.txt     | battleship/read.txt| Sample guide to run the program|
-| resources     | battleship/resources| Resources that applied to the game such as animation, sounds, images and fonts etc.|
-|highscores.txt| battle/resources/highscores.txt|Save the high scores.|
-|hit.wav| battle/resources/sounds/hit.wav| Hit sound.|
-|lose.wav| battle/resources/sounds/lose.wav| Lose sounds.|
+| resources     | battleship/Resources| Resources that applied to the game such as animation, sounds, images and fonts etc.|
+|highscores.txt| battle/Resources/highscores.txt|Save the high scores.|
+|hit.wav| battle/Resources/sounds/hit.wav| Hit sound.|
+|lose.wav| battle/Resources/sounds/lose.wav| Lose sounds.|
 |deploy_button_hl.png|battleship/Resources/images|Image that is used to indicate the chosen ship|
 |deploy_dir_button_horiz.png, deploy_dir_button_vert.png, diploy_play-button.png, deploy_randomize_button.png|battleship/Resources/images|Button images that are used during the deployment stage of the game|
 |deploy_jpg|battleship/Resources/images|The background image for deployment stage of the game|
