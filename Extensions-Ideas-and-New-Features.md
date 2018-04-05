@@ -1,1 +1,5 @@
-Extensions Ideas and New Features
+## Extensions Ideas and New Features
+1. Back button can be added to the page, so it is easier for users to navigate around the program.
+2. A label can be implemented in the game page so that users will know the way they can exit the game, which is to press ESC button on keyboard.
+3. An indication can be used to indicate AI difficulty selection.
+4. Images can be used for target hit and missed for better UI.
