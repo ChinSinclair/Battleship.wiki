@@ -16,5 +16,3 @@
 6. ShipName
 	Typo on documentation
 
-7. AIOption
-        Missing easy option
