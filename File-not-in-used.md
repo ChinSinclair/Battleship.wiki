@@ -17,3 +17,5 @@
 9. Resources/images/Swinburne.jpg
 
 10. Resources/images/SwinGameAni.png
+
+11. Resources/sounds/SwinGameStart.wav
