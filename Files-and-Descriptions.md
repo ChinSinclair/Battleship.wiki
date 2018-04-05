@@ -9,6 +9,18 @@
 |highscores.txt| battle/resources/highscores.txt|Save the high scores.|
 |hit.wav| battle/resources/sounds/hit.wav| Hit sound.|
 |lose.wav| battle/resources/sounds/lose.wav| Lose sounds.|
+|deploy_button_hl.png|battleship/Resources/images|Image that is used to indicate the chosen ship|
+|deploy_dir_button_horiz.png, deploy_dir_button_vert.png, diploy_play-button.png, deploy_randomize_button.png|battleship/Resources/images|Button images that are used during the deployment stage of the game|
+|deploy_jpg|battleship/Resources/images|The background image for deployment stage of the game|
+|discover.jpg|battleship/Resources/images|The background image for gameplay stage of the game|
+|explosion.png|battleship/Resources/images|Sprite icons indicating explosion when ship is hit during the game|
+|loader_empty.png, loader_full.png|battleship/Resources/images|The loading bar that indicates how much of the game is being loaded|
+|main_page.jpg|battleship/Resources/images|The main page of the game|
+|ship_deploy_horiz_1.png, ship_deploy_horiz_2.png, ship_deploy_horiz_3.png, ship_deploy_horiz_4.png, ship_deploy_horiz_5.png|battleship/Resources/images|The horizontal ship icon in the deployment stage of the game|
+|ship_deploy_vert_1.png, ship_deploy_vert_2.png, ship_deploy_vert_3.png, ship_deploy_vert_4.png, ship_deploy_vert_5.png|battleship/Resources/images|The vertical ship icon in the deployment stage of the game|
+|splash.png|battleship/Resources/images|Sprite icons indicating splash when nothing is hit when targeted during the game|
+|SplashBack.png|battleship/Resources/images|Buffer image background|
+|SwinGameAni.jpg, SwinGameAni.png|battleship/Resources/images|SwinGame framework startup animation|
 |UtilityFunctions.vb| battleship/src/UtilityFunctions.vb|This includes a number of utility methods for drawing and interacting with the Mouse.|
 |DeploymentController.vb| battleship/src/DeploymentController.vb|Controls the players' actions during the deployment phase.|
 |DiscoveryController.vb| battleship/src/DiscoveryController.vb| Handled the battle phase.|
