@@ -8,4 +8,4 @@
 ## Han Zong's suggestions
 1. Add timer to the game play allowing users to compare the time taken to complete a game.
 2. Add in EasyAI difficulty level.
-3. Add enemy's ship list to identify which ship has been hit, and which is still is the game.
+3. Add enemy's ship list to identify which ship has been hit, and which is still in the game.
