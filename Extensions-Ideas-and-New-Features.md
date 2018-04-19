@@ -9,3 +9,8 @@
 1. Add timer to the game play allowing users to compare the time taken to complete a game.
 2. Add in EasyAI difficulty level.
 3. Add enemy's ship list to identify which ship has been hit, and which is still in the game.
+
+## Harshit's suggestions
+1. Make a button to pause and play music.
+2. Add a How to play guide in main menu.
+3. Add a quick restart button in the game which ends the current game and restarts a new one.
