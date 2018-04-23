@@ -1,5 +1,5 @@
 ## We will be using C# Coding Conventions (C# Programming Guide) from
-# https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
+### https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions
 
 ## Explanation for some of basic principles
 ### Indentation: 
